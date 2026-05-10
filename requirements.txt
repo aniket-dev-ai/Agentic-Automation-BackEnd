@@ -25,3 +25,4 @@ torchaudio
 tqdm
 watchdog
 yt-dlp
+groq
