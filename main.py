@@ -39,11 +39,9 @@ def run_pipeline(source :str, language :str = "english") -> dict:
 
 if __name__ == "__main__":
     # CLI entry point
-    # source = input("Enter YouTube URL or local file path: ").strip()
-    # language = input("Language (english/hinglish): ").strip() or "english"
-    
-    source = "https://www.youtube.com/watch?v=oGdt3tzo074"
-    result = run_pipeline(source, language = "hinglish")
+    source = input("Enter YouTube URL or local file path: ").strip()
+    language = input("Language (english/hinglish): ").strip() or "english"
+    result = run_pipeline(source, language)
 
     print("\n" + "=" * 60)
     print(f"📌 Title: {result['title']}")
